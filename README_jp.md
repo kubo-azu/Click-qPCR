@@ -20,7 +20,7 @@ Click-qPCR用のインプットファイル作成を補助するツールとし�
 
 このリポジトリには，下記論文に付随する Shiny アプリのソースコードが含まれています。
 
-Kubota, A. and Tajima, A. (2025). *Bio-protocol*, 15(1384). <https://doi.org/10.21769/BioProtoc.5513>.
+Kubota, A. and Tajima, A. (2025). *Bio-protocol*, 15(22), e5513. <https://doi.org/10.21769/BioProtoc.5513>.
 
 **本ツールの出力結果を使用する場合，<ins>この論文を必ず引用</ins>してください。（学会発表や卒業研究なども含む）**
 

@@ -26,7 +26,7 @@ Try it here: [https://kubo-azu.shinyapps.io/Click-Prep/](https://kubo-azu.shinya
 
 This repository contains the source code for the Shiny app accompanying the paper as follows:
 
-Kubota, A. and Tajima, A. (2025). *Bio-protocol*, 15(1384). <https://doi.org/10.21769/BioProtoc.5513>.
+Kubota, A. and Tajima, A. (2025). *Bio-protocol*, 15(22), e5513. <https://doi.org/10.21769/BioProtoc.5513>.
 
 **Please cite this paper if you use this app or code in your research.**
 
