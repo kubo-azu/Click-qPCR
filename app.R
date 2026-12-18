@@ -125,7 +125,7 @@ ui <- fluidPage(title = "Click-qPCR: Ultra-Simple Tool for Interactive qPCR Data
             <li>Data with very low (e.g., <15) or high (e.g., >35) Cq values, or amplification efficiencies outside the 90-110% range, may be unreliable. We recommend following quality criteria, such as the MIQE guidelines (<a href='https://doi.org/10.1373/clinchem.2008.112797' target='_blank'>Bustin et al., <i>Clin Chem</i>, 2009</a>; updated <a href='https://doi.org/10.1093/clinchem/hvaf043' target='_blank'>MIQE 2.0, 2025</a>).</li>
             <li>This tool does not include any validation step for assessing the quality of uploaded data.</li>
             <li>Uploaded data are processed only in memory during your session and are never recorded on the server.</li>
-            <li>Please <strong>cite this paper</strong> if you use this app in your research: <u>Kubota, A. and Tajima, A. (2025). <i>Bio-protocol</i>, 15(1384). (<a href='https://doi.org/10.21769/BioProtoc.5513' target='_blank'>https://doi.org/10.21769/BioProtoc.5513</a>).</u>
+            <li>Please <strong>cite this paper</strong> if you use this app in your research: <u>Kubota, A. and Tajima, A. (2025). <i>Bio-protocol</i>, 15(22), e5513. (<a href='https://doi.org/10.21769/BioProtoc.5513' target='_blank'>https://doi.org/10.21769/BioProtoc.5513</a>).</u>
           </ul>"
                     )
                 ),
